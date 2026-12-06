@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06080D" />
+      <stop offset="55%" stop-color="#0A0E17" />
+      <stop offset="100%" stop-color="#0D0A18" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#FF0055" stop-opacity="0.7" />
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#FF0055" />
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="18%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowMagenta" cx="85%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#FF0055" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#FF0055" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="55%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="cyberGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.75" stroke-opacity="0.45" />
+    </pattern>
+
+    <radialGradient id="gridMaskGrad" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15" />
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="880" height="260" fill="url(#gridMaskGrad)" />
+    </mask>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="258" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base & Ambient Glows -->
+    <rect width="880" height="260" fill="url(#bgGrad)" />
+    <rect width="880" height="260" fill="url(#cyberGrid)" mask="url(#gridMask)" />
+    <rect width="880" height="260" fill="url(#glowCyan)" />
+    <rect width="880" height="260" fill="url(#glowMagenta)" />
+    <rect width="880" height="260" fill="url(#glowViolet)" />
+
+    <!-- Top Accent Bar -->
+    <rect x="0" y="0" width="880" height="3" fill="url(#accentLine)" />
+
+    <!-- Terminal / Window Header -->
+    <circle cx="32" cy="30" r="5" fill="#FF0055" opacity="0.9" />
+    <circle cx="50" cy="30" r="5" fill="#F59E0B" opacity="0.9" />
+    <circle cx="68" cy="30" r="5" fill="#00F0FF" opacity="0.9" />
+
+    <text x="90" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#64748B" letter-spacing="1.2">
+      shmpstudio://profile.sys
+    </text>
+
+    <!-- Top Right Badges -->
+    <rect x="650" y="17" width="112" height="24" rx="12" fill="#0F172A" stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="665" cy="29" r="3.5" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="676" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0" letter-spacing="1">
+      ACTIVE · BGU
+    </text>
+
+    <rect x="772" y="17" width="82" height="24" rx="12" fill="#1E1035" stroke="#A855F7" stroke-opacity="0.7" stroke-width="1" />
+    <text x="813" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#D8B4FE" letter-spacing="1.2">
+      ★ PRO
+    </text>
+
+    <!-- Subtle Divider -->
+    <line x1="28" y1="54" x2="852" y2="54" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Glitch Chromatic SHMP STUDIO Wordmark -->
+    <g transform="translate(36, 128)">
+      <!-- Cyan offset layer -->
+      <text x="-3" y="-1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="900" fill="#00F0FF" opacity="0.78" letter-spacing="3">
+        SHMP STUDIO
+        <animate attributeName="x" values="-3;-4.5;-2;-3" dur="4s" repeatCount="indefinite" />
+      </text>
+      <!-- Magenta offset layer -->
+      <text x="3" y="1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="900" fill="#FF0055" opacity="0.78" letter-spacing="3">
+        SHMP STUDIO
+        <animate attributeName="x" values="3;4.5;2;3" dur="4s" repeatCount="indefinite" />
+      </text>
+      <!-- Crisp White Core -->
+      <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="900" fill="#F8FAFC" letter-spacing="3">
+        SHMP STUDIO
+      </text>
+    </g>
+
+    <!-- Subtitle & Role -->
+    <text x="38" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#E2E8F0" letter-spacing="0.4">
+      Yehonathan Ben Ami  <tspan fill="#00F0FF">·</tspan>  Indie Builder &amp; Product Engineer
+    </text>
+
+    <!-- Terminal Prompt Tagline -->
+    <rect x="36" y="184" width="540" height="36" rx="8" fill="#090D16" stroke="#1E293B" stroke-width="1" />
+    <text x="52" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00F0FF">
+      &gt;_
+    </text>
+    <text x="78" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#CBD5E1">
+      Shopify Apps · Framer Plugins · iOS Apps · AI Agents
+    </text>
+    <rect x="524" y="195" width="8" height="15" rx="1" fill="#FF0055">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Decorative Right-Side Cyber Telemetry -->
+    <g transform="translate(620, 82)" opacity="0.95">
+      <rect x="0" y="0" width="228" height="138" rx="12" fill="#090D16" fill-opacity="0.85" stroke="#1E293B" stroke-width="1" />
+      <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#94A3B8" letter-spacing="1.2">
+        SYSTEM TELEMETRY
+      </text>
+      <line x1="16" y1="36" x2="212" y2="36" stroke="#1E293B" stroke-width="1" />
+
+      <text x="16" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#64748B">ROLE</text>
+      <text x="212" y="58" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#00F0FF">Founder / Maker</text>
+
+      <text x="16" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#64748B">STACK</text>
+      <text x="212" y="80" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#F8FAFC">TS · Next.js · Swift</text>
+
+      <text x="16" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#64748B">FOCUS</text>
+      <text x="212" y="102" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#FF0055">Plugins · Commerce</text>
+
+      <text x="16" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#64748B">REGION</text>
+      <text x="212" y="124" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#A855F7">Israel (UTC+2)</text>
+    </g>
+  </g>
+
+  <!-- Outer Glowing Border -->
+  <rect x="1" y="1" width="878" height="258" rx="16" stroke="url(#borderGrad)" stroke-width="1.5" />
+</svg>
