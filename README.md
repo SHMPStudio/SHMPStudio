@@ -5,63 +5,58 @@
 <br />
 
 <a href="mailto:studioshmp@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-studioshmp%40gmail.com-090D16?style=for-the-badge&logo=gmail&logoColor=00F0FF&labelColor=090D16&color=00F0FF" alt="Email SHMP Studio" />
+  <img src="https://img.shields.io/badge/Email-studioshmp%40gmail.com-0B0D14?style=flat-square&logo=gmail&logoColor=00F0FF&labelColor=0B0D14&color=1F2937" alt="Email" />
 </a>
-<a href="https://github.com/SHMPStudio?tab=repositories">
-  <img src="https://img.shields.io/badge/GITHUB-SHMPStudio-090D16?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=090D16&color=8B5CF6" alt="GitHub Repositories" />
-</a>
-<a href="https://github.com/SHMPStudio/luuqframer">
-  <img src="https://img.shields.io/badge/OPEN_SOURCE-luuqframer-090D16?style=for-the-badge&logo=framer&logoColor=FF0055&labelColor=090D16&color=FF0055" alt="Luuq Framer Plugin" />
-</a>
-<img src="https://img.shields.io/badge/GITHUB-PRO_%E2%98%85-090D16?style=for-the-badge&logo=githubsponsors&logoColor=C084FC&labelColor=090D16&color=C084FC" alt="GitHub Pro" />
+<img src="https://img.shields.io/badge/Focus-Shopify_Apps-0B0D14?style=flat-square&logo=shopify&logoColor=00F0FF&labelColor=0B0D14&color=1F2937" alt="Shopify Apps" />
+<img src="https://img.shields.io/badge/Focus-Framer_Plugins-0B0D14?style=flat-square&logo=framer&logoColor=FF0055&labelColor=0B0D14&color=1F2937" alt="Framer Plugins" />
 
 </div>
 
 <br />
 
-### `01 // WHAT I BUILD`
+### <img src="https://cdn.simpleicons.org/shopify/00F0FF" width="16" height="16" alt="Shopify" />&nbsp; Shopify Apps
+
+| App | What it does | Stack |
+| :--- | :--- | :--- |
+| **Agentify — WhatsApp AI** | Customer support chatbot for Shopify merchants via Meta Cloud API | `Next.js 16` · `Prisma` · `OpenAI` · `Polaris` · `App Bridge v4` |
+| **Just Product Upsells** | Conversion-focused product upsell flows for Shopify storefronts | `TypeScript` · `Shopify` |
+
+#### **(Just) App Suite** — 5 storefront apps in a Turborepo monorepo (`Remix` · `Prisma` · `PostgreSQL` · `Redis` · `Liquid`)
+
+| App | Purpose |
+| :--- | :--- |
+| **Trust Badges & Icons** | Checkout trust and security assurance badges with zero CLS |
+| **Countdown Timer** | Non-drift urgency countdown timer for flash sales and promotions |
+| **Sticky Add-to-Cart** | Persistent 1-click mobile buy bar triggered via IntersectionObserver |
+| **Announcement Bars** | Sticky, scrolling marquee, rotating carousel, and flash sale bars |
+| **AI SEO Blog Post** | GPT-4o-mini powered SEO blog post generator publishing to Shopify |
+
+<br />
+
+### <img src="https://cdn.simpleicons.org/framer/FF0055" width="16" height="16" alt="Framer" />&nbsp; Framer Plugins
+
+| Plugin | What it does | Stack |
+| :--- | :--- | :--- |
+| **Skwiz** | Batch image compression (JPEG, PNG, WebP, AVIF) with live preview inside Framer | `TypeScript` · `Framer API` |
+| **Luuq Video** | Custom video workflow and embed plugin for Framer | `TypeScript` · `Framer API` |
+| **SocialFeeds** | Social feeds manager plugin for Framer sites | `JavaScript` · `Framer API` |
+
+<br />
+
+### Stack
 
 <div align="center">
-  <img src="./assets/focus-matrix.svg" alt="Shopify Apps, Framer Plugins, iOS & Web Apps" width="100%" />
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,remix,react,tailwind,nodejs,prisma,postgres,redis,vite,vitest,docker,figma,git,githubactions&theme=dark" alt="TypeScript, Next.js, Remix, React, Tailwind CSS, Node.js, Prisma, PostgreSQL, Redis, Vite, Vitest, Docker, Figma, Git, GitHub Actions" />
 </div>
 
 <br />
 
-### `02 // FEATURED PROJECTS`
-
-| Product | Category | Stack & Highlights | Access |
-| :--- | :--- | :--- | :--- |
-| **Agentify — WhatsApp AI** | Shopify App | AI customer support chatbot via **Next.js 16**, **Prisma**, **OpenAI**, **Meta Cloud API**, **Polaris**, **App Bridge v4** | `Private` |
-| **Skwiz** | Framer Plugin | Batch image compression (**JPEG / PNG / WebP / AVIF**) with live preview inside Framer (**TypeScript**) | `Private` |
-| **Luuq Video** | Framer Plugin | Custom video integration & workflow plugin for Framer (**TypeScript**) | [`SHMPStudio/luuqframer`](https://github.com/SHMPStudio/luuqframer) |
-| **SocialFeeds** | Framer Plugin | Social feeds manager plugin for the Framer ecosystem (**JavaScript**) | `Private` |
-| **Lapse** | iOS Mobile App | Native mobile experience built in **Swift** ([Legal Docs](https://github.com/SHMPStudio/LapseIOSAppLegalPages)) | `Private` |
-| **Just Product Upsells** | Shopify App | Conversion-focused upsell tooling for Shopify merchants (**TypeScript**) | `Private` |
-
-<br />
-
-### `03 // TECH ARSENAL`
+### Contribution Activity
 
 <div align="center">
-  <img src="./assets/tech-stack.svg" alt="Tech Arsenal — TypeScript, Next.js 16, React, Framer SDK, Prisma, OpenAI, Swift" width="100%" />
-</div>
-
-<br />
-
-### `04 // LIVE TELEMETRY & CONTRIBUTION MATRIX`
-
-<div align="center">
-  <img src="./assets/telemetry-stats.svg" alt="GitHub Telemetry Stats" width="100%" />
-  <br /><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHMPStudio/SHMPStudio/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHMPStudio/SHMPStudio/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/SHMPStudio/SHMPStudio/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/SHMPStudio/SHMPStudio/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/footer.svg" alt="SHMP Studio" width="100%" />
 </div>
