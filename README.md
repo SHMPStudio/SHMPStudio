@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="SHMP Studio — Yehonathan Ben Ami" width="100%" />
+<img src="./assets/hero-banner.svg" alt="SHMP Studio — Johnathan" width="100%" />
 
 <br />
 
@@ -37,7 +37,7 @@
 
 | Plugin | What it does | Stack |
 | :--- | :--- | :--- |
-| **Skwiz** | Batch image compression (JPEG, PNG, WebP, AVIF) with live preview inside Framer | `TypeScript` · `Framer API` |
+| **Skwiz** | Batch image compression (JPEG, PNG, WebP, AVIF) with live preview inside Framer — 10,000+ users | `TypeScript` · `Framer API` |
 | **Luuq Video** | Custom video workflow and embed plugin for Framer | `TypeScript` · `Framer API` |
 | **SocialFeeds** | Social feeds manager plugin for Framer sites | `JavaScript` · `Framer API` |
 
